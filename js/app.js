@@ -8,6 +8,7 @@ import SuggestionEngine from './suggestion-engine.js';
 import ImageLoader from './camera.js';
 import HistoryModule from './history.js';
 import i18n from './i18n.js';
+import Stats from './stats.js';
 
 const sections = {
   hero: document.getElementById('section-hero'),
@@ -48,6 +49,9 @@ const elements = {
   statBad: document.getElementById('stat-bad'),
   statTopSuggestion: document.getElementById('stat-top-suggestion'),
   btnExport: document.getElementById('btn-export'),
+  statUsageCount: document.getElementById('stat-usage-count'),
+  statVisitCount: document.getElementById('stat-visit-count'),
+  statUserCount: document.getElementById('stat-user-count'),
 };
 
 let currentView = 'home';
@@ -55,6 +59,19 @@ let currentSuggestions = [];
 let isAnalyzing = false;
 let cachedImageData = null;
 let currentRecordId = null;
+
+function updateStatsDisplay() {
+  const stats = Stats.getStats();
+  if (elements.statUsageCount) {
+    elements.statUsageCount.textContent = stats.usageCount || 0;
+  }
+  if (elements.statVisitCount) {
+    elements.statVisitCount.textContent = stats.visitCount || 0;
+  }
+  if (elements.statUserCount) {
+    elements.statUserCount.textContent = stats.userCount || 0;
+  }
+}
 
 function showSection(name) {
   for (const [key, section] of Object.entries(sections)) {
@@ -142,6 +159,10 @@ async function analyzeImage(imageData) {
 
     await HistoryModule.add(record);
     currentRecordId = record.id;
+
+    Stats.incrementUsage();
+    updateStatsDisplay();
+
     logger.info('App', '分析完成并保存记录');
   } catch (e) {
     logger.error('App', '分析过程出错:', e.message);
@@ -696,6 +717,9 @@ function initEventListeners() {
 async function init() {
   ErrorBoundary.init();
   Toast.init();
+
+  Stats.init();
+  updateStatsDisplay();
 
   i18n.init();
   i18n.updateAllText();

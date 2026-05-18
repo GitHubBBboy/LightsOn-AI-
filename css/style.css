@@ -954,6 +954,69 @@ body {
   border-top: 1px solid var(--border-light);
 }
 
+/* ===== Stats Section ===== */
+.stats-section {
+  margin: 0 auto 40px;
+  max-width: 800px;
+  padding: 0 20px;
+}
+
+.stats-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  padding: 32px 20px;
+  background: transparent;
+  border-radius: var(--radius);
+  border: none;
+  box-shadow: none;
+}
+
+.stats-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.stats-item:not(:last-child)::after {
+  display: none;
+}
+
+.stats-number {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--primary);
+  line-height: 1;
+}
+
+.stats-label {
+  font-size: 13px;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+@media (max-width: 600px) {
+  .stats-container {
+    gap: 20px;
+    padding: 24px 16px;
+  }
+
+  .stats-item:not(:last-child)::after {
+    right: -10px;
+    height: 32px;
+  }
+
+  .stats-number {
+    font-size: 28px;
+  }
+
+  .stats-label {
+    font-size: 12px;
+  }
+}
+
 /* ===== Toast ===== */
 #toast-container {
   position: fixed;

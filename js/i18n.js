@@ -43,7 +43,12 @@ const translations = {
     loading: {
       text: '正在分析光线...',
     },
-    footer: 'LightsOn v0.0.2 · AI 驱动的照片光线分析工具',
+    footer: 'LightsOn v0.0.4 · AI 驱动的照片光线分析工具',
+    stats: {
+      usage: '脚本生成',
+      visits: '网站访问',
+      users: '用户人数',
+    },
     toast: {
       tooDark: '照片太暗了，请在明亮环境下拍摄后重试',
       noFace: '未检测到人脸，请上传一张包含人脸的照片哦',
@@ -154,7 +159,12 @@ const translations = {
     loading: {
       text: 'Analyzing lighting...',
     },
-    footer: 'LightsOn v0.0.2 · AI-Powered Photo Lighting Analysis Tool',
+    footer: 'LightsOn v0.0.4 · AI-Powered Photo Lighting Analysis Tool',
+    stats: {
+      usage: 'Script Generation',
+      visits: 'Website Visits',
+      users: 'Users',
+    },
     toast: {
       tooDark: 'Photo is too dark, please shoot in a brighter environment',
       noFace: 'No face detected, please upload a photo with a face',
