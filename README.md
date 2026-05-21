@@ -1,34 +1,34 @@
-# LightsOn · AI 照片光线诊断工具
+# LightsOn · AI Photo Light Diagnostics Tool
 
-一句话看懂你的照片光线问题，秒给补光方案
-
----
-
-### 项目简介
-上传照片，3秒内自动识别面部光线问题（太暗/背光/阴影/顶光），并给出具体可执行的补光建议。  
-**纯前端运行，无需服务器，隐私安全，零成本部署。**
+Instantly understand your photo's lighting issues and get actionable lighting fixes in seconds.
 
 ---
 
-## ✨ 核心特色
-- 🧠 **智能光线诊断**：自动检测人脸，精准识别4类常见光线问题，给出严重程度评级
-- 💡 **个性化补光建议**：根据问题类型生成针对性方案，包含操作步骤、难度等级、成本标签
-- 🔒 **纯本地运行**：不上传服务器、不调用API、无广告、完全免费，照片隐私100%安全
-- 🚀 **开箱即用**：静态网站，拖到任何托管平台即可上线，新手零门槛
+### About This Project
+Upload a photo, and in 3 seconds, the tool automatically detects facial lighting problems (too dark, backlit, shadowed, overhead-lit) and provides step-by-step, actionable lighting recommendations.  
+100% client-side, no server required, privacy-first, zero-cost deployment.
 
 ---
 
-## 🚀 快速部署
+## ✨ Key Features
+- 🧠 **AI-Powered Light Diagnostics**: Detects faces automatically, identifies 4 common lighting issues with severity ratings.
+- 💡 **Personalized Lighting Advice**: Generates targeted solutions with clear steps, difficulty levels, and cost tags.
+- 🔒 **Local-First & Privacy-Focused**: No photo uploads, no API calls, no ads, completely free. Your photos stay private on your device.
+- 🚀 **Ready-to-Use Static Site**: Works on any static hosting platform with zero setup, perfect for beginners.
 
-### 环境要求
-支持 Windows / Mac / Linux，任意现代浏览器即可使用。
+---
 
-### 本地使用
+## 🚀 Quick Deployment
+
+### Requirements
+Works on Windows / Mac / Linux, and any modern web browser.
+
+### Local Usage
 ```bash
-# 克隆项目
-git clone https://github.com/你的ID/仓库名.git
-cd 仓库名
+# Clone the repository
+git clone https://github.com/your-username/your-repo-name.git
+cd your-repo-name
 
-# 方式1：直接双击 index.html 本地打开
-# 方式2：启动本地开发服务器
+# Option 1: Open index.html directly in your browser
+# Option 2: Run a local development server
 npx serve .
